@@ -39,7 +39,7 @@ Sistema de gestión para un colegio, desarrollado en un equipo de 6 personas. Tr
 
 ## Seguridad
 
-Realicé en equipo un pentesting académico de caja negra y caja blanca a una plataforma web. En mi trabajo he participado en la revisión de seguridad y en la corrección de hallazgos.
+Realicé con USWTE, en un equipo de 3 personas, un pentesting de caja negra y caja blanca a una plataforma web desarrollada en la Universidad Autónoma de Chile. También he participado en la revisión de seguridad y en la corrección de hallazgos.
 
 ## Cómo trabajo
 
@@ -47,7 +47,7 @@ Uso herramientas de IA como apoyo, y reviso y pruebo los cambios antes de entreg
 
 ## In English
 
-I am a Full Stack Developer at USWTE and a fifth-year Computer Engineering student at Universidad Autónoma de Chile. I work on a web platform for bars and restaurants that is already in production, building features from the interface to the database with TypeScript, React, Next.js and PostgreSQL. I also have hands-on experience in application security, including a black box and white box penetration test done as a university team project, and fixing security findings at work. I use AI tools as support, and I review and test changes before delivering them. I want to keep growing in backend development and cybersecurity.
+I am a Full Stack Developer at USWTE and a fifth-year Computer Engineering student at Universidad Autónoma de Chile. I work on a web platform for bars and restaurants that is already in production, building features from the interface to the database with TypeScript, React, Next.js and PostgreSQL. I also have hands-on experience in application security, including a black box and white box penetration test carried out with USWTE, in a team of three, on a web platform developed at the university, and fixing security findings at work. I use AI tools as support, and I review and test changes before delivering them. I want to keep growing in backend development and cybersecurity.
 
 ## Contacto
 
