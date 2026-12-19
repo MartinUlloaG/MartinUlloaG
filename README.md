@@ -39,11 +39,7 @@ Sistema de gestión para un colegio, desarrollado en un equipo de 6 personas. Tr
 
 ## Seguridad
 
-Realicé con USWTE, en un equipo de 3 personas, un pentesting de caja negra y caja blanca a una plataforma web desarrollada en la Universidad Autónoma de Chile. También he participado en la revisión de seguridad y en la corrección de hallazgos.
-
-## Cómo trabajo
-
-Uso herramientas de IA como apoyo, y reviso y pruebo los cambios antes de entregarlos.
+Realicé en un equipo de 3 personas, un pentesting de caja negra y caja blanca a una plataforma web desarrollada en la Universidad Autónoma de Chile. También he participado en la revisión de seguridad y en la corrección de hallazgos.
 
 ## In English
 
